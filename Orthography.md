@@ -2,6 +2,8 @@ Here we attempt to establish a standard for spelling Old English words. This is 
 
 This standard is still in development and the dictionary may not necessarily follow this standard yet.
 
+Our standard is based largely on Early West Saxon. This is because West Saxon is the best-attested dialect, and Early West Saxon is, unsurprisingly, more conservative than Late West Saxon, and EWS spellings convey more information about the history of the word. However, Late West Saxon is much better attested.
+
 
 ## Word-final double consonants
 
@@ -12,9 +14,9 @@ Some words have a stem that ends with a doubled consonant, but sometimes it is n
 
 Written as _ie_, even if the word is unattested with it. For example, _ġiefan_, not _ġifan_ or _ġyfan_.
 
-In late manuscripts, the vowels _i_ and _y_ sometimes alternate seemingly at random. This is not the same thing as unstable _i_/_y_; we know that _cyning_ was never read as _ciening_ in Early West Saxon even though in late manuscripts we find spellings such as _kining_.
+In late manuscripts, the vowels _i_ and _y_ sometimes alternate seemingly at random. This is not the same thing as unstable _i_/_y_; we know for instance that _cyning_ was never read as _ciening_ in West Saxon, even though in late manuscripts we find spellings such as _kining_; rather, the _y_ was produced by i-mutation of _u_ (PGmc _kuningaz_ > OE _cyning_).
 
 
 ## _io_
 
-Spell as _eo_: _Bēowulf_, not _Bīowulf_. Exceptions might be made for words that are not attested in West Saxon.
+Spell as _eo_: _Bēowulf_, not _Bīowulf_. Exceptions might be made for words that are not attested with the _eo_ spelling.
