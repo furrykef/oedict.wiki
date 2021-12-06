@@ -20,3 +20,8 @@ In late manuscripts, the vowels _i_ and _y_ sometimes alternate seemingly at ran
 ## _io_
 
 Spell as _eo_: _Bēowulf_, not _Bīowulf_. Exceptions might be made for words that are not attested with the _eo_ spelling.
+
+
+## _-u_/_-o_
+
+Spell with _-u_: _beadu_, not _beado_.
