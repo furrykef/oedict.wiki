@@ -10,4 +10,4 @@ Some words have a stem that ends with a doubled consonant, but sometimes it is n
 
 ## Unstable _i_
 
-Written as _ie_, even if the word is unattested with it.
+Written as _ie_, even if the word is unattested with it. For example, _ġiefan_, not _ġifan_ or _ġyfan_.
