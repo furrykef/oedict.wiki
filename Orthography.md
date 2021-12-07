@@ -10,6 +10,11 @@ Our standard is based largely on Early West Saxon. This is because West Saxon is
 Some words have a stem that ends with a doubled consonant, but sometimes it is not doubled when there is no suffix: one writes _cattas_, but _cat_ and _catt_ are equally valid. In all such cases, we choose the doubled form, and so the lemma should be _catt_.
 
 
+## Short _a_/_o_ before nasals
+
+Prefer _a_ except when it is clear that _o_ is closer to the Proto-Germanic form.
+
+
 ## Unstable _i_/_y_
 
 Written as _ie_, even if the word is unattested with it. For example, _ġiefan_, not _ġifan_ or _ġyfan_.
