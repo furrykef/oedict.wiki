@@ -2,7 +2,12 @@ Here we attempt to establish a standard for spelling Old English words. This is 
 
 This standard is still in development and the dictionary may not necessarily follow this standard yet.
 
-Our standard is based largely on Early West Saxon. This is because West Saxon is the best-attested dialect, and Early West Saxon is, unsurprisingly, more conservative than Late West Saxon, and EWS spellings convey more information about the history of the word. However, Late West Saxon is much better attested.
+Our standard is based largely on Early West Saxon. This is because West Saxon is the best-attested dialect, and Early West Saxon is, unsurprisingly, more conservative than Late West Saxon, thus conveying more information about the history of the word. However, Late West Saxon is much better attested.
+
+
+## Leveling
+
+Prefer forms such as _burg_ to _burh_, as these forms are more etymological and more consistent with other forms.
 
 
 ## Word-final double consonants
