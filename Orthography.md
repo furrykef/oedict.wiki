@@ -31,15 +31,17 @@ In late manuscripts, the vowels _i_ and _y_ sometimes alternate seemingly at ran
 
 Check the etymology if possible:
 
-* PGmc _eu_ becomes _ēo_
-* PGmc _e_ becomes _eo_
+* PGmc _eu_ becomes _ēo_ (_īo_ with i-mutation)
+* PGmc _e_ becomes _eo_ (_io_ with i-mutation)
 * PGmc _iu_ becomes _īo_
 * PGmc _i_ becomes _io_
 * PGmc _ju_ becomes _ġio_
 
 When the etymology is uncertain, e.g. _ācweorna_, or if the word is a loanword, e.g. _prēost_, use _eo_ or _ēo_.
 
-This is a somewhat artificial convention based on sound change laws. It may not be that anyone ever wrote according to these rules, and we certainly find manuscripts with words such as _gesion_ where one might expect _geseon_ (from PGmc _\*gahsehwaną_).
+Remember that class I weak verbs exhibit i-mutation: _strīonan_, not _strēonan_ (the historical _ēo_ i-mutates to _īo_, though it changes back to _ēo_ in LWS).
+
+This is a somewhat artificial convention based on sound change laws. It may not be that anyone ever wrote according to these rules, and we certainly find manuscripts with words such as <gesion> where one might expect <geseon> (from PGmc _\*gahsehwaną_).
 
 
 ## _-u_/_-o_
