@@ -1,4 +1,4 @@
-Here we attempt to establish a standard for spelling Old English words. This is mainly used to determine the lemma of a given word.
+Here we attempt to establish a standard for spelling Old English words. This is mainly used to determine the lemma of a given word and is not intended as a standard for general use.
 
 This standard is still in development and the dictionary may not necessarily follow this standard yet.
 
@@ -38,6 +38,8 @@ Check the etymology if possible:
 * PGmc _ju_ becomes _ġio_
 
 When the etymology is uncertain, e.g. _ācweorna_, or if the word is a loanword, e.g. _prēost_, use _eo_ or _ēo_.
+
+This is a somewhat artificial convention based on sound change laws. It may not be that anyone ever wrote according to these rules, and we certainly find manuscripts with words such as _gesion_ where one might expect _geseon_ (from PGmc _\*gahsehwaną_).
 
 
 ## _-u_/_-o_
