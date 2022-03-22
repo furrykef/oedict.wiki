@@ -27,9 +27,17 @@ Written as _ie_, even if the word is unattested with it. For example, _ġiefan_,
 In late manuscripts, the vowels _i_ and _y_ sometimes alternate seemingly at random. This is not the same thing as unstable _i_/_y_; we know for instance that _cyning_ was never read as _ciening_ in West Saxon, even though in late manuscripts we find spellings such as _kining_; rather, the _y_ was produced by i-mutation of _u_ (PGmc _kuningaz_ > OE _cyning_).
 
 
-## _io_
+## _eo_/_io_
 
-Spell as _eo_: _Bēowulf_, not _Bīowulf_. Exceptions might be made for words that are not attested with the _eo_ spelling.
+Check the etymology if possible:
+
+* PGmc _eu_ becomes _ēo_
+* PGmc _e_ becomes _eo_
+* PGmc _iu_ becomes _īo_
+* PGmc _i_ becomes _io_
+* PGmc _ju_ becomes _ġio_
+
+When the etymology is uncertain, e.g. _ācweorna_, or if the word is a loanword, e.g. _prēost_, use _eo_ or _ēo_.
 
 
 ## _-u_/_-o_
