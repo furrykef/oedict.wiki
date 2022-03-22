@@ -39,8 +39,6 @@ Check the etymology if possible:
 
 When the etymology is uncertain, e.g. _ācweorna_, or if the word is a loanword, e.g. _prēost_, use _eo_ or _ēo_.
 
-Remember that class I weak verbs exhibit i-mutation: _strīonan_, not _strēonan_ (the historical _ēo_ i-mutates to _īo_, though it changes back to _ēo_ in LWS).
-
 This is a somewhat artificial convention based on sound change laws. It may not be that anyone ever wrote according to these rules, and we certainly find manuscripts with words such as <gesion> where one might expect <geseon> (from PGmc _\*gahsehwaną_).
 
 
