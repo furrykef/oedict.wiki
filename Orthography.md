@@ -24,7 +24,7 @@ Prefer _a_ except when it is clear that _o_ is closer to the Proto-Germanic form
 
 Written as _ie_, even if the word is unattested with it. For example, _ġiefan_, not _ġifan_ or _ġyfan_.
 
-In late manuscripts, the vowels _i_ and _y_ sometimes alternate seemingly at random. This is not the same thing as unstable _i_/_y_; we know for instance that _cyning_ was never read as _ciening_ in West Saxon, even though in late manuscripts we find spellings such as _kining_; rather, the _y_ was produced by i-mutation of _u_ (PGmc _kuningaz_ > OE _cyning_).
+In late manuscripts, the vowels _i_ and _y_ sometimes alternate seemingly at random. This is not the same thing as unstable _i_/_y_; we know for instance that _cyning_ was never read as _ciening_ in West Saxon, even though in late manuscripts we find spellings such as _kining_; rather, the _y_ was produced by i-mutation of _u_ (PGmc _\*kuningaz_ > OE _cyning_).
 
 
 ## _eo_/_io_
