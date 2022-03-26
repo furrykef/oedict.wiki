@@ -14,6 +14,11 @@ Ways in which words can vary:
 5. Weak vs. strong (_flēot_ vs. _flēote_)
 6. Prefixes that don't change the meaning (_cnāwan_ vs. _ġecnāwan_ vs. _becnāwan_)
 
+Reasons we may want to distinguish these in our dictionary include:
+
+1. Some of these words were distinct even before the Old English period, thus having different etymologies.
+2. Though these words share their senses, we may want to use different example sentences. It is a bit odd to give an example of _becnāwan_ if the user looks up _ġecnāwan_, even though they are synonyms.
+
 
 ## Entry
 
