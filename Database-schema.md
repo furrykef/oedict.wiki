@@ -26,7 +26,7 @@ An entry has the following:
 
 * `lemma`: Primary key. If two entries have the same lemma, leave the first one unsuffixed and add a digit to the second.
 * `variants`: a regex, e.g., `[ck][iy](n[iy])?n(g|cg|gc)`
-* etymology: Markdown, e.g., `PGmc. _*kuningaz_`
+* `etymology`: Markdown, e.g., `PGmc. _*kuningaz_`
 
 Parts of speech, genders, paradigms, and definitions are indicated in different tables, as a given entry might have more than one of these.
 
