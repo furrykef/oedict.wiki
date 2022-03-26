@@ -8,10 +8,11 @@ Sometimes multiple words come from the same root and mean the same thing. We nee
 Ways in which words can vary:
 
 1. Variant spelling (_cyning_ vs. _kiningc_)
-2. Haplology or other corruption (_cyning_ vs. _cyng_)
-3. Gender confusion (_forca_ vs. _force_)
-4. Weak vs. strong (_flēot_ vs. _flēote_)
-5. Prefixes that don't change the meaning (_cnāwan_ vs. _ġecnāwan_ vs. _becnāwan_)
+2. Unstressed vowel insertion or deletion (_besema_ vs. _besma_)
+3. Haplology or other corruption (_cyning_ vs. _cyng_)
+4. Gender confusion (_forca_ vs. _force_)
+5. Weak vs. strong (_flēot_ vs. _flēote_)
+6. Prefixes that don't change the meaning (_cnāwan_ vs. _ġecnāwan_ vs. _becnāwan_)
 
 
 ## Entry
