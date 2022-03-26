@@ -6,7 +6,7 @@ An entry has the following:
 
 * id (surrogate)
 * lemma (e.g., `cyning`)
-* variant form regex (e.g., `[ck][iy](?:n[iy])?n(?:c|cg|gc)`)
+* variant form regex (e.g., `[ck][iy](?:n[iy])?n(?:g|cg|gc)`)
 * etymology (e.g., `PGmc. _*kuningaz_`)
 * definition
 * comments
