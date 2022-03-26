@@ -20,15 +20,51 @@ Reasons we may want to distinguish these in our dictionary include:
 2. Though these words share their senses, we may want to use different example sentences. It is a bit odd to give an example of _becnāwan_ if the user looks up _ġecnāwan_, even though they are synonyms.
 
 
-## Entry
+## `entry`
 
 An entry has the following:
 
-* id (surrogate)
-* lemma (e.g., `cyning`)
-* variant form regex (e.g., `[ck][iy](?:n[iy])?n(?:g|cg|gc)`)
-* etymology (e.g., `PGmc. _*kuningaz_`)
-* definition
-* comments
+* `lemma`: Primary key. If two entries have the same lemma, leave the first one unsuffixed and add a digit to the second.
+* `variants`: a regex, e.g., `[ck][iy](n[iy])?n(g|cg|gc)`
+* etymology: Markdown, e.g., `PGmc. _*kuningaz_`
 
-Part of speech, gender, and paradigms are indicated in different tables.
+Parts of speech, genders, paradigms, and definitions are indicated in different tables, as a given entry might have more than one of these.
+
+
+## `entry_tags`
+
+* `id`
+* `tag`
+
+
+## `sense`
+
+* `entry_id`: Part of key.
+* `part_of_speech`: Part of key.
+* `sense_num`: Should be sequential, starting from 1, for each combination of `entry_id` and `part_of_speech`. Part of key.
+* `definition`: Markdown.
+
+
+## `sense_example`
+
+* `entry_id`: Part of key.
+* `sense_num`: Part of key.
+* `oe_text`
+* `latin_text`: A Latin translation corresponding to this OE text (or more likely the Latin source of the OE text).
+* `source`: Foreign key of `example_source`.
+
+
+## `example_source`
+
+* `name`
+* `type`: Should be `good_prose`, `bad_prose`, or `poetry`. "Good" prose is prose that is thought to be idiomatic, such as Ælfric's Homilies. "Bad" prose is prose produced by overly stiff (or even erroneous) translations from Latin and especially by interlinear glosses, such as Ælfric's Colloquy; thus, example sentences from these sources are not ideal. Prose is assumed to be good unless we have a specific reason to call it bad.
+
+
+## `userdata`
+
+This table is left empty when making public dumps of the database.
+
+* `name`: Primary key.
+* `password`: Hash. Use Argon2 w/ salt.
+* `email`
+* `created`: Timestamp of account creation.
