@@ -20,11 +20,16 @@ Some words have a stem that ends with a doubled consonant, but sometimes it is n
 Prefer _a_ except when it is clear that _o_ is closer to the Proto-Germanic form.
 
 
-## Unstable _i_/_y_
+## cg/gg
+
+Write as _cg_ when hard and _ċġ_ when palatalized: _frocga_, _seċġan_.
+
+
+## Unstable _i_
 
 Written as _ie_, even if the word is unattested with it. For example, _ġiefan_, not _ġifan_ or _ġyfan_.
 
-In late manuscripts, the vowels _i_ and _y_ sometimes alternate seemingly at random. This is not the same thing as unstable _i_/_y_; we know for instance that _cyning_ was never read as _ciening_ in West Saxon, even though in late manuscripts we find spellings such as _kining_; rather, the _y_ was produced by i-mutation of _u_ (PGmc _\*kuningaz_ > OE _cyning_).
+In late manuscripts, the vowels _i_ and _y_ sometimes alternate seemingly at random. This is not the same thing as unstable _i_; we know for instance that _cyning_ was never read as _ciening_ in West Saxon, even though in late manuscripts we find spellings such as _kining_; rather, the _y_ was produced by i-mutation of _u_ (PGmc _\*kuningaz_ > OE _cyning_).
 
 
 ## _eo_/_io_
