@@ -13,6 +13,7 @@ Ways in which words can vary:
 4. Gender confusion (_forca_ vs. _force_)
 5. Weak vs. strong (_flēot_ vs. _flēote_)
 6. Prefixes that don't change the meaning (_cnāwan_ vs. _ġecnāwan_ vs. _becnāwan_)
+7. Pleonasmic compounding (_īeġ_ vs. _īeġland_)
 
 Reasons we may want to distinguish these in our dictionary include:
 
