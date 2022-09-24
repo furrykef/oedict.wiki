@@ -1,4 +1,4 @@
-Here we attempt to establish a standard for spelling Old English words. This is mainly used to determine the lemma of a given word and is not intended as a standard for general use.
+Here we attempt to establish a standard for spelling Old English words. This is mainly used to determine the canonical form of a given word and is not intended as a standard for general use.
 
 This standard is still in development and the dictionary may not necessarily follow this standard yet.
 
