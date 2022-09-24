@@ -7,4 +7,4 @@ There are some problems, though:
 * Some words have an uncertain origin
 * Some words exhibit metathesis (_*frustaz_ > _frost_ or _forst_?)
 * Some words exhibit haplology (_*kuningaz_ > _cyning_ > _cyng_)
-* Some words exhibit other complex changes (PWGmc _*pligiþu_ > _pliht_)
+* Some words exhibit other complex and rare changes (PWGmc _*pligiþu_ > _pliht_)
