@@ -44,7 +44,7 @@ Check the etymology if possible:
 
 When the etymology is uncertain, e.g. _ācweorna_, or if the word is a loanword, e.g. _prēost_, use _eo_ or _ēo_.
 
-This is a somewhat artificial convention based on sound change laws. It may not be that anyone ever wrote according to these rules, and we certainly find manuscripts with words such as <gesion> where one might expect <geseon> (from PGmc _\*gahsehwaną_).
+This is a somewhat artificial convention based on sound change laws. It may not be that anyone ever wrote according to these rules, and we certainly find manuscripts with words such as \<gesion> where one might expect \<geseon> (from PGmc _\*gahsehwaną_).
 
 
 ## _-u_/_-o_
