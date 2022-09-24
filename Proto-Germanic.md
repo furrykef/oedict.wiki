@@ -5,6 +5,6 @@ There are some problems, though:
 * Some words were borrowed from Latin (_sēricum_ > _seolc_)
 * Some words were borrowed from Old Norse
 * Some words have an uncertain origin
-* Some words exhibit methathesis (_*frustaz_ > _frost_ or _forst_?)
+* Some words exhibit metathesis (_*frustaz_ > _frost_ or _forst_?)
 * Some words exhibit haplology (_*kuningaz_ > _cyning_ > _cyng_)
 * Some words exhibit other complex changes (PWGmc _*pligiþu_ > _pliht_)
