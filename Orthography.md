@@ -40,11 +40,13 @@ Check the etymology if possible:
 * PGmc _e_ becomes _eo_ (_io_ with i-mutation)
 * PGmc _iu_ becomes _īo_
 * PGmc _i_ becomes _io_
-* PGmc _ju_ becomes _ġio_
+* PGmc _ju_ becomes _ġeo_
 
 When the etymology is uncertain, e.g. _ācweorna_, or if the word is a loanword, e.g. _prēost_, use _eo_ or _ēo_.
 
 This is a somewhat artificial convention based on sound change laws. It may not be that anyone ever wrote according to these rules, and we certainly find manuscripts with words such as \<gesion> where one might expect \<geseon> (from PGmc _\*gahsehwaną_).
+
+An earlier version of this orthography instead proposed _ġio_ for PGmc _ju_ (e.g., _ġiong_), since /j/ and /i/ are related sounds. We have decided, however, that the vowel in _ġeo_ is strictly orthographic, serving only to mark palatalization of the preceding consonant; in such cases, _e_ should be used.
 
 
 ## _-u_/_-o_
